@@ -39,6 +39,8 @@ services:
   solution:
     container_name: solution
     runtime: nvidia
+    env_file:
+      - .env
     environment:
       DEV: True
     expose:
